@@ -22,7 +22,7 @@ const systems = [
       "Seven mechanical seal series—including EN 12756 balanced (SF-B) and unbalanced (SF-U) process seals up to 25 bar and 200 °C, outside PTFE bellows (SF-P), single & tapered spring (SF-S / SF-T), elastomer bellows (SF-MJ), and direct Grundfos replacements (SF-G).",
     productImage: mechanicalSealsImg,
     ctaLabel: "Explore Mechanical Seals",
-    ctaHref: "/products#mechanical-seals",
+    ctaHref: "/products?category=mechanical-seals",
     specs: [
       { label: "Shaft Sizes", val: "10 mm to 100 mm" },
       { label: "Operating Pressure", val: "Up to 25 bar" },
@@ -41,7 +41,7 @@ const systems = [
       "Engineered for chemical process and harsh industrial duties—available in open/closed metallic impellers (ANSI B73.1, ISO 5199/2858), solid polymer moulded (PP/GFRPP/UHMWPE), armoured polymer, and PVDF/FEP/PFA lined pumps up to 230 °C.",
     productImage: pumpsImg,
     ctaLabel: "Explore Industrial Pumps",
-    ctaHref: "/products#industrial-pumps",
+    ctaHref: "/products?category=industrial-pumps",
     specs: [
       { label: "Flow Capacity", val: "Up to 600 m³/hr" },
       { label: "Differential Head", val: "Up to 160 m" },
@@ -60,7 +60,7 @@ const systems = [
       "Sleeve and flanged bearings featuring resilient fluted rubber linings bonded inside brass, bronze, stainless steel, or composite shells—harnessing water to lubricate, cool, and continuously flush abrasive grit.",
     productImage: cutlassBearingImg,
     ctaLabel: "Explore Cutlass Bearings",
-    ctaHref: "/products#cutlass-bearings",
+    ctaHref: "/products?category=cutlass-bearings",
     specs: [
       { label: "Shaft Diameters", val: "25 mm to 400 mm" },
       { label: "Shell Metallurgy", val: "Brass, Bronze, SS, Composite" },

@@ -175,14 +175,13 @@ export default function ProductsHero() {
               style={{
                 ...backLineAnimStyle,
                 backgroundImage:
-                  "linear-gradient(180deg, rgba(255, 255, 255, 0.34) 0%, rgba(148, 163, 184, 0.14) 68%, rgba(7, 13, 28, 0.02) 100%)",
+                  "linear-gradient(180deg, rgba(255, 255, 255, 0.88) 0%, rgba(226, 232, 240, 0.56) 58%, rgba(148, 163, 184, 0.22) 100%)",
                 WebkitBackgroundClip: "text",
                 backgroundClip: "text",
+                WebkitTextFillColor: "transparent",
                 color: "transparent",
-                WebkitTextStroke: "clamp(1px, 0.12vw, 1.8px) rgba(255, 255, 255, 0.32)",
-                paintOrder: "stroke fill",
               }}
-              className="block text-[13.8vw] sm:text-[min(13vw,184px)] lg:text-[min(12.2vw,184px)] leading-[0.86] font-bold tracking-[-0.02em] uppercase whitespace-nowrap select-none drop-shadow-[0_14px_34px_rgba(0,0,0,0.7)] will-change-[opacity,transform]"
+              className="block text-[12.8vw] sm:text-[min(13vw,184px)] lg:text-[min(12.2vw,184px)] leading-[0.86] font-bold tracking-[-0.02em] uppercase whitespace-nowrap select-none drop-shadow-[0_14px_34px_rgba(0,0,0,0.7)] will-change-[opacity,transform]"
             >
               ENGINEERED
             </span>

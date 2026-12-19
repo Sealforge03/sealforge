@@ -99,7 +99,7 @@ export default function ProductDetailView({ product, relatedProducts }) {
             </Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
             <Link
-              href={`/products#${product.category}`}
+              href={`/products?category=${product.category}`}
               className="hover:text-brand-950 transition-colors"
             >
               {product.categoryLabel}

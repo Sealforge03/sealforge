@@ -10,19 +10,19 @@ const divisions = [
     code: "01",
     name: "Mechanical Seals",
     spec: "EN 12756 · Up to 25 Bar · -20 °C to +200 °C",
-    href: "/products#mechanical-seals",
+    href: "/products?category=mechanical-seals",
   },
   {
     code: "02",
     name: "Industrial Pumps",
     spec: "ISO 5199 / ANSI B73.1 · Up to 600 m³/hr · 230 °C",
-    href: "/products#industrial-pumps",
+    href: "/products?category=industrial-pumps",
   },
   {
     code: "03",
     name: "Cutlass Bearings",
     spec: "25 mm – 400 mm Bore · 100% Water-Lubricated",
-    href: "/products#cutlass-bearings",
+    href: "/products?category=cutlass-bearings",
   },
 ];
 

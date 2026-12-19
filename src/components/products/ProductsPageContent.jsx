@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useMemo, useRef } from "react";
+import React, { useEffect, useState, useMemo, useRef } from "react";
 import ProductsHero from "./ProductsHero";
 import ProductsFilterBar from "./ProductsFilterBar";
 import ProductCard from "./ProductCard";
@@ -34,10 +34,40 @@ const categoryMeta = {
   },
 };
 
+const VALID_CATEGORIES = new Set([
+  "all",
+  "mechanical-seals",
+  "industrial-pumps",
+  "cutlass-bearings",
+]);
+
 export default function ProductsPageContent() {
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
   const catalogueRef = useRef(null);
+
+  useEffect(() => {
+    const syncFromUrl = () => {
+      const hash = window.location.hash.replace(/^#/, "");
+      const params = new URLSearchParams(window.location.search);
+      const paramCat = params.get("category");
+      const target = VALID_CATEGORIES.has(hash)
+        ? hash
+        : VALID_CATEGORIES.has(paramCat)
+        ? paramCat
+        : null;
+
+      if (target) {
+        setSelectedCategory(target);
+      } else {
+        setSelectedCategory("all");
+      }
+    };
+
+    syncFromUrl();
+    window.addEventListener("hashchange", syncFromUrl);
+    return () => window.removeEventListener("hashchange", syncFromUrl);
+  }, []);
 
   const handleSelectCategory = (categoryId) => {
     setSelectedCategory(categoryId);

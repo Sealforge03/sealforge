@@ -31,7 +31,7 @@ const divisions = [
       "Direct Grundfos (HQQE, BQQE) and MG1 / John Crane interchange",
       "Custom shaft sizes & non-standard gland retrofits",
     ],
-    link: "/products#mechanical-seals",
+    link: "/products?category=mechanical-seals",
     buttonText: "Explore Mechanical Seals",
   },
   {
@@ -54,7 +54,7 @@ const divisions = [
       "Heavy-duty fluoropolymer-lined (PVDF / FEP / PFA) up to 230°C",
       "Built for reliable mechanical seal compatibility",
     ],
-    link: "/products#industrial-pumps",
+    link: "/products?category=industrial-pumps",
     buttonText: "Explore Industrial Pumps",
   },
   {
@@ -77,7 +77,7 @@ const divisions = [
       "Zero oil leakage with continuous hydrodynamic debris flushing",
       "Custom outer diameters, lengths & flanged configurations",
     ],
-    link: "/products#cutlass-bearings",
+    link: "/products?category=cutlass-bearings",
     buttonText: "Explore Cutlass Bearings",
   },
 ];
