@@ -4,6 +4,7 @@ import React, { useState, useMemo, useRef } from "react";
 import ProductsHero from "./ProductsHero";
 import ProductsFilterBar from "./ProductsFilterBar";
 import ProductCard from "./ProductCard";
+import ProductDivisionGuide from "./ProductDivisionGuide";
 import MaterialsGuideSection from "./MaterialsGuideSection";
 import ProductsCtaSection from "./ProductsCtaSection";
 import Reveal from "@/components/about/Reveal";
@@ -29,7 +30,7 @@ const categoryMeta = {
     eyebrow: "Hydrodynamic Shaft Support",
     title: "Water-Lubricated Cutlass Bearings",
     subtitle:
-      "Resilient fluted rubber sleeve and flanged bearings (25 mm – 400 mm) in naval brass, bronze, stainless steel, and composite shells.",
+      "Resilient fluted rubber sleeve and flanged bearings (25 mm – 400 mm) in brass, bronze, stainless steel, and composite shells.",
   },
 };
 
@@ -188,6 +189,9 @@ export default function ProductsPageContent() {
           </div>
         </div>
       </section>
+
+      {/* 3. Division Comparison & Quick Filter Guide */}
+      <ProductDivisionGuide onSelectDivision={handleSelectCategory} />
 
       {/* 4. Material Guide & EN 12756 Reference */}
       <MaterialsGuideSection />

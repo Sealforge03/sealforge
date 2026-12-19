@@ -45,7 +45,7 @@ export const FLUID_FIELDS = [
   { name: "fluidName", label: "Fluid name / Medium", placeholder: "e.g. Boiler feed water, H2SO4" },
   { name: "temperature", label: "Temperature (°C)", placeholder: "e.g. 85" },
   { name: "pressure", label: "Pressure (bar)", placeholder: "e.g. 12" },
-  { name: "shaftSpeed", label: "Speed (RPM)", placeholder: "e.g. 2900" },
+  { name: "shaftSpeed", label: "Speed (RPM)", placeholder: "e.g. 3600" },
   {
     name: "rotationDirection",
     label: "Direction of rotation",
@@ -68,7 +68,7 @@ export const OTHER_FIELDS = [
   { name: "vaporPressure", label: "Vapor pressure", placeholder: "e.g. 0.58 bar @ 85 °C" },
   { name: "referenceDrawingNo", label: "Reference drawing No.", placeholder: "e.g. GA-2041" },
   { name: "barrierFluid", label: "Barrier / Buffer fluid", placeholder: "e.g. DM Water, Thermal Oil, N2" },
-  { name: "applicableStandard", label: "Applicable standard", placeholder: "e.g. EN 12756, API 682, ISO 5199" },
+  { name: "applicableStandard", label: "Applicable standard", placeholder: "e.g. EN 12756, ISO 5199, ANSI B73.1" },
 ];
 
 export const SPECIAL_FEATURES = [

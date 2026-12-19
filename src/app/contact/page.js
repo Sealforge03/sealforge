@@ -21,7 +21,7 @@ export const metadata = {
     "seal selection datasheet",
     "cutlass bearing enquiry",
     "Grundfos seal replacement cross reference",
-    "A1 Chunawala Compound Kurla West"
+    "Chunawala Compound Kurla West"
   ],
   alternates: {
     canonical: `${SITE_URL}/contact`,

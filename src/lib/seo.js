@@ -38,7 +38,7 @@ export function buildOrganizationSchema({ includeContactPoint = false } = {}) {
     name: companyInfo.name,
     legalName: companyInfo.legalName,
     url: SITE_URL,
-    logo: `${SITE_URL}/sealforge.svg`,
+    logo: `${SITE_URL}/sealforge-blue.png`,
     slogan: "Precision. Performance. Trust.",
     email: companyInfo.email,
     telephone: companyInfo.phone,

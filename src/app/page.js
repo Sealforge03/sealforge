@@ -31,7 +31,7 @@ export const metadata = {
     "stern tube cutlass bearing",
     "EN 12756 mechanical seal",
     "ISO 5199 centrifugal pump",
-    "A1 Chunawala Compound Kurla West"
+    "Chunawala Compound Kurla West"
   ],
   alternates: { canonical: `${SITE_URL}/` },
   openGraph: {

@@ -134,7 +134,7 @@ export default function ProductsHero() {
       ref={sectionRef}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      className="relative isolate h-auto pt-22 pb-10 sm:pt-20 sm:pb-8 sm:min-h-[600px] sm:h-[100svh] sm:max-h-[900px] flex flex-col items-center justify-center overflow-hidden bg-[#070d1c] text-white border-b border-white/10"
+      className="relative isolate h-auto pt-20 pb-10 sm:pt-14 lg:pt-16 sm:pb-6 sm:min-h-[620px] sm:h-dvh flex flex-col items-center justify-center overflow-hidden bg-[#070d1c] text-white border-b border-white/10"
     >
       {/* Layer 0: Blueprint Background (moves slightly opposite on parallax) */}
       <div
@@ -165,15 +165,6 @@ export default function ProductsHero() {
 
       {/* Centered Composition */}
       <div className="mx-auto w-full px-2 sm:px-6 flex flex-col items-center justify-center text-center">
-        {/* Top Eyebrow */}
-        <div
-          style={backLineAnimStyle}
-          className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/[0.04] px-3.5 py-1 text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] uppercase text-bronze-300 mb-3 sm:mb-4 backdrop-blur-xs"
-        >
-          <span className="w-1.5 h-1.5 rounded-full bg-bronze-400" />
-          <span>SEALFORGE HARDWARE PORTFOLIO</span>
-        </div>
-
         <h1 className="relative w-full flex flex-col items-center justify-center">
           {/* Layer 2 (Back, z-1): Metallic Etched "ENGINEERED" */}
           <div
@@ -191,7 +182,7 @@ export default function ProductsHero() {
                 WebkitTextStroke: "clamp(1px, 0.12vw, 1.8px) rgba(255, 255, 255, 0.32)",
                 paintOrder: "stroke fill",
               }}
-              className="block text-[13.8vw] sm:text-[13.4vw] lg:text-[13vw] leading-[0.86] font-bold tracking-[-0.02em] uppercase whitespace-nowrap select-none drop-shadow-[0_14px_34px_rgba(0,0,0,0.7)] will-change-[opacity,transform]"
+              className="block text-[13.8vw] sm:text-[min(13vw,184px)] lg:text-[min(12.2vw,184px)] leading-[0.86] font-bold tracking-[-0.02em] uppercase whitespace-nowrap select-none drop-shadow-[0_14px_34px_rgba(0,0,0,0.7)] will-change-[opacity,transform]"
             >
               ENGINEERED
             </span>
@@ -200,7 +191,7 @@ export default function ProductsHero() {
           {/* Layer 3 (Middle, z-2): Wide All-Product Portfolio Image (moved slightly higher over ENGINEERED) */}
           <div
             ref={imageLayerRef}
-            className="relative z-[2] -mt-[4.8vw] sm:-mt-[5.8vw] lg:-mt-[6.2vw] w-[98vw] sm:w-[95vw] md:w-[92vw] lg:w-[88vw] xl:w-[84vw] max-w-[680px] sm:max-w-[1340px] mx-auto will-change-transform transition-transform duration-300 ease-out"
+            className="relative z-[2] -mt-[4.8vw] sm:-mt-[min(5.5vw,78px)] w-[98vw] sm:w-[96vw] lg:w-[94vw] xl:w-[92vw] max-w-[1520px] mx-auto will-change-transform transition-transform duration-300 ease-out"
           >
             <div
               style={imageAnimStyle}
@@ -216,8 +207,8 @@ export default function ProductsHero() {
                   src={heroCompositeImg}
                   alt="SealForge Mechanical Seals, Industrial Pumps, and Cutlass Bearings"
                   priority
-                  sizes="(max-width: 640px) 98vw, (max-width: 1024px) 92vw, 86vw"
-                  className="w-full h-auto max-h-[34svh] sm:max-h-[40svh] lg:max-h-[44svh] object-contain drop-shadow-[0_28px_56px_rgba(0,0,0,0.9)]"
+                  sizes="(max-width: 640px) 98vw, (max-width: 1024px) 96vw, 92vw"
+                  className="w-full h-auto max-h-[40svh] sm:max-h-[46svh] lg:max-h-[50svh] xl:max-h-[54svh] object-contain drop-shadow-[0_28px_56px_rgba(0,0,0,0.9)]"
                 />
               </div>
 
@@ -239,7 +230,7 @@ export default function ProductsHero() {
           {/* Layer 4 (Front, z-3): Metallic Bronze "CATALOGUE." visible cleanly inside 100svh */}
           <div
             ref={frontLineRef}
-            className="relative z-[3] -mt-[5.8vw] sm:-mt-[6.8vw] lg:-mt-[7.2vw] w-full flex justify-center will-change-transform transition-transform duration-300 ease-out pointer-events-none"
+            className="relative z-[3] -mt-[5.8vw] sm:-mt-[min(6.4vw,90px)] w-full flex justify-center will-change-transform transition-transform duration-300 ease-out pointer-events-none"
           >
             <span
               style={{
@@ -250,7 +241,7 @@ export default function ProductsHero() {
                 backgroundClip: "text",
                 WebkitTextFillColor: "transparent",
               }}
-              className="relative block text-[14.2vw] sm:text-[13.6vw] lg:text-[13.4vw] leading-[0.84] font-bold tracking-[-0.03em] uppercase whitespace-nowrap select-none drop-shadow-[0_18px_36px_rgba(7,13,28,0.98)] drop-shadow-[0_4px_10px_rgba(0,0,0,0.85)] will-change-[opacity,transform]"
+              className="relative block text-[14.2vw] sm:text-[min(13.2vw,188px)] lg:text-[min(12.5vw,188px)] leading-[0.84] font-bold tracking-[-0.03em] uppercase whitespace-nowrap select-none drop-shadow-[0_18px_36px_rgba(7,13,28,0.98)] drop-shadow-[0_4px_10px_rgba(0,0,0,0.85)] will-change-[opacity,transform]"
             >
               CATALOGUE.
             </span>
@@ -260,7 +251,7 @@ export default function ProductsHero() {
         {/* Layer 5 (Front, z-4): Buttons directly under "CATALOGUE." */}
         <div
           style={buttonsAnimStyle}
-          className="relative z-[4] mt-6 sm:mt-7 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 w-full max-w-[290px] sm:max-w-none will-change-[opacity,transform]"
+          className="relative z-[4] mt-5 sm:mt-5 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 w-full max-w-[290px] sm:max-w-none will-change-[opacity,transform]"
         >
           <Button variant="primary" href="#mechanical-seals" className="w-full sm:w-auto">
             Explore Products

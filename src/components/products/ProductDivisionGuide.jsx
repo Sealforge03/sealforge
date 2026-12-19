@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import Button from "@/components/common/Button";
 import Reveal from "@/components/about/Reveal";
 import { Activity, Anchor, ArrowRight, Check, Disc } from "lucide-react";
@@ -12,6 +13,7 @@ import cutlassBearingImg from "@/assets/cutlass-bearing-main.webp";
 const divisions = [
   {
     id: "01",
+    categoryId: "mechanical-seals",
     family: "Division 01",
     title: "Mechanical Seals",
     tag: "EN 12756 Standards",
@@ -34,6 +36,7 @@ const divisions = [
   },
   {
     id: "02",
+    categoryId: "industrial-pumps",
     family: "Division 02",
     title: "Industrial Pumps",
     tag: "ISO 5199 / ANSI B73.1",
@@ -44,18 +47,19 @@ const divisions = [
     desc: "Non-API overhung centrifugal pumps engineered for aggressive acids, corrosive chemicals, industrial water, and abrasive slurries.",
     metrics: [
       { label: "Capacity / Head", value: "Up to 600 m³/hr · 160 m head" },
-      { label: "Wetted Builds", value: "316SS, Hastelloy, PP, PVDF, PFA" },
+      { label: "Wetted Builds", value: "SS316, Hastelloy, PP, PVDF, PFA" },
     ],
     features: [
       "Open, semi-open & closed impellers in metallic & polymer builds",
       "Heavy-duty fluoropolymer-lined (PVDF / FEP / PFA) up to 230°C",
-      "Built for zero-leakage mechanical seal compatibility",
+      "Built for reliable mechanical seal compatibility",
     ],
     link: "/products#industrial-pumps",
     buttonText: "Explore Industrial Pumps",
   },
   {
     id: "03",
+    categoryId: "cutlass-bearings",
     family: "Division 03",
     title: "Cutlass Bearings",
     tag: "Water-Lubricated",
@@ -66,7 +70,7 @@ const divisions = [
     desc: "Water-lubricated sleeve bearings for marine propulsion, stern tubes, vertical turbine pumps, hydro turbines, and dredging.",
     metrics: [
       { label: "Shaft Range", value: "25 mm – 400 mm + custom" },
-      { label: "Shell Options", value: "Naval Brass, Bronze, SS, Composite" },
+      { label: "Shell Options", value: "Brass, Bronze, SS, Composite" },
     ],
     features: [
       "Resilient fluted, spiral, circular & polygon elastomer profiles",
@@ -78,7 +82,7 @@ const divisions = [
   },
 ];
 
-export default function ContactProductGuide() {
+export default function ProductDivisionGuide({ onSelectDivision }) {
   const [activeId, setActiveId] = useState(divisions[0].id);
   const active = divisions.find((d) => d.id === activeId) || divisions[0];
   const ActiveIcon = active.Icon;
@@ -96,19 +100,18 @@ export default function ContactProductGuide() {
           <div className="max-w-2xl space-y-3">
             <div className="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest uppercase text-bronze-600">
               <span className="w-1.5 h-1.5 rounded-full bg-bronze-600" />
-              <span>Not Sure What You Need?</span>
+              <span>Not Sure Which Line Fits?</span>
             </div>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-brand-950 leading-[1.1]">
-              That&apos;s okay.{" "}
-              <span className="text-bronze-600">Pick a starting point.</span>
+              Still deciding?{" "}
+              <span className="text-bronze-600">Compare our divisions.</span>
             </h2>
           </div>
 
           <p className="max-w-md text-sm sm:text-base text-slate-600 leading-relaxed">
-            You don&apos;t need complete specs before reaching out. Preview our
-            three engineering divisions below or jump straight to the enquiry
-            form.
+            Compare our three core engineering lines below to filter straight to
+            the right product family, or reach out for custom selection support.
           </p>
         </Reveal>
 
@@ -116,7 +119,11 @@ export default function ContactProductGuide() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
           {/* Left: Interactive Division Selector Cards */}
           <div className="lg:col-span-5 flex flex-col justify-between gap-3.5">
-            <div className="space-y-3.5" role="tablist" aria-label="SealForge product divisions">
+            <div
+              className="space-y-3.5"
+              role="tablist"
+              aria-label="SealForge product divisions"
+            >
               {divisions.map((div) => {
                 const isSelected = div.id === activeId;
                 const Icon = div.Icon;
@@ -127,15 +134,15 @@ export default function ContactProductGuide() {
                     role="tab"
                     aria-selected={isSelected}
                     onClick={() => setActiveId(div.id)}
-                    className={`group relative w-full text-left rounded-2xl border p-5 transition-all duration-250 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#253664] ${
+                    className={`group relative w-full text-left rounded-2xl border p-4 sm:p-5 transition-all duration-250 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#253664] ${
                       isSelected
                         ? "border-[#253664] bg-[#253664] text-white shadow-[0_16px_36px_-16px_rgba(37,54,100,0.55)]"
                         : "border-slate-200/90 bg-slate-50/70 text-brand-950 hover:border-[#253664]/40 hover:bg-white"
                     }`}
                   >
-                    <div className="flex items-start gap-4">
+                    <div className="flex items-start gap-3.5 sm:gap-4">
                       <span
-                        className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl transition-colors ${
+                        className={`flex h-10 w-10 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-xl transition-colors ${
                           isSelected
                             ? "bg-white/12 text-bronze-300"
                             : "bg-white border border-slate-200/90 text-[#253664] group-hover:border-[#253664]/30"
@@ -163,7 +170,7 @@ export default function ContactProductGuide() {
                           />
                         </div>
 
-                        <h3 className="mt-1 text-lg font-bold tracking-tight">
+                        <h3 className="mt-1 text-base sm:text-lg font-bold tracking-tight">
                           {div.title}
                         </h3>
 
@@ -181,17 +188,17 @@ export default function ContactProductGuide() {
               })}
             </div>
 
-            {/* Bottom Prompt to Jump to Form */}
-            <div className="rounded-2xl border border-slate-200/80 bg-slate-50/80 px-5 py-3.5 flex items-center justify-between gap-3">
+            {/* Bottom Prompt to Jump to Contact Form */}
+            <div className="rounded-2xl border border-slate-200/80 bg-slate-50/80 px-4 sm:px-5 py-3.5 flex flex-wrap items-center justify-between gap-2.5">
               <span className="text-xs sm:text-sm font-medium text-slate-600">
                 Have a part number or pump model?
               </span>
-              <a
-                href="#conversation"
+              <Link
+                href="/contact#conversation"
                 className="shrink-0 font-mono text-xs font-bold uppercase tracking-wider text-[#253664] hover:text-bronze-700 underline decoration-bronze-500 underline-offset-4 transition-colors"
               >
                 Ask an engineer
-              </a>
+              </Link>
             </div>
           </div>
 
@@ -200,7 +207,7 @@ export default function ContactProductGuide() {
             <div
               key={active.id}
               role="tabpanel"
-              className="relative isolate flex h-full flex-col justify-between overflow-hidden rounded-3xl bg-brand-950 p-6 sm:p-8 lg:p-10 text-white shadow-[0_24px_60px_-24px_rgba(10,17,34,0.45)]"
+              className="relative isolate flex h-full flex-col justify-between overflow-hidden rounded-3xl bg-brand-950 p-5 sm:p-8 lg:p-10 text-white shadow-[0_24px_60px_-24px_rgba(10,17,34,0.45)]"
             >
               <div
                 aria-hidden="true"
@@ -228,7 +235,7 @@ export default function ContactProductGuide() {
                   </p>
                 </div>
 
-                <div className="sm:col-span-5 relative h-44 sm:h-48 w-full flex items-center justify-center">
+                <div className="sm:col-span-5 relative h-40 sm:h-48 w-full flex items-center justify-center">
                   <Image
                     src={active.image}
                     alt={active.imageAlt}
@@ -275,10 +282,19 @@ export default function ContactProductGuide() {
 
               {/* Bottom Actions */}
               <div className="mt-7 flex flex-wrap items-center gap-3.5 border-t border-white/10 pt-6">
-                <Button variant="primary" href={active.link}>
-                  {active.buttonText}
-                </Button>
-                <Button variant="white" href="#conversation">
+                {onSelectDivision ? (
+                  <Button
+                    variant="primary"
+                    onClick={() => onSelectDivision(active.categoryId)}
+                  >
+                    {active.buttonText}
+                  </Button>
+                ) : (
+                  <Button variant="primary" href={active.link}>
+                    {active.buttonText}
+                  </Button>
+                )}
+                <Button variant="white" href="/contact#conversation">
                   Enquire About {active.title}
                 </Button>
               </div>

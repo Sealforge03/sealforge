@@ -9,13 +9,13 @@ export const companyInfo = {
   email: "sales@sealforge.in",
   website: "www.sealforge.in",
   address: {
-    line1: "A1 Chunawala Compound, LBS Marg",
-    line2: "Kurla (West), Mumbai 400 070",
+    line1: "Chunawala Compound",
+    line2: "Kurla (West), Mumbai - 400 070",
     state: "Maharashtra",
     country: "India",
-    full: "A1 Chunawala Compound, LBS Marg, Kurla (West), Mumbai 400 070, Maharashtra, India"
+    full: "Chunawala Compound, Kurla (West), Mumbai - 400 070, Maharashtra, India"
   },
-  operatingHours: "Monday – Saturday: 9:00 AM – 7:00 PM IST",
+  operatingHours: "Monday – Friday: 9:00 AM – 5:00 PM IST",
   stats: [
     { label: "Shaft Diameters", value: "25 – 400+ mm", desc: "Standard & Custom engineered" },
     { label: "Pumping Capacity", value: "Up to 600 m³/hr", desc: "ISO 5199 / 2858 compliant" },
@@ -28,9 +28,9 @@ export const cataloguesData = [
   {
     id: "mechanical-seals",
     title: "Mechanical Seals Catalogue",
-    series: "SF-B, SF-U, SF-C, SF-S, SF-M, SF-G",
+    series: "SF-B, SF-U, SF-P, SF-S, SF-T, SF-MJ, SF-G",
     tagline: "Engineered For A Better Tomorrow",
-    desc: "Complete technical reference for balanced, unbalanced, single coil, multi-spring, cartridge, and OEM replacement mechanical seals. Includes fluid compatibility guide, API flush plans, and face material limits.",
+    desc: "Complete technical reference for balanced, unbalanced, bellows, single-spring, and OEM replacement mechanical seals. Includes fluid compatibility guide and face material limits.",
     pages: 12,
     size: "11.1 MB",
     pdfPath: "/downloads/sealforge-mechanical-seals-catalogue.pdf",
@@ -43,9 +43,9 @@ export const cataloguesData = [
     ],
     highlights: [
       "Face materials: Carbon, Silicon Carbide (SSiC), Tungsten Carbide",
-      "Metallurgy: SS 316, Hastelloy C-276 springs",
+      "Metallurgy: SS316, Hastelloy C-276 springs",
       "Secondary seals: NBR, EPDM, FKM, FFKM, PTFE, Graphite",
-      "Full API 682 flush plan guidelines & dimensional tables"
+      "EN 12756 dimensional tables & fluid compatibility guidelines"
     ]
   },
   {
@@ -102,7 +102,7 @@ export const productCategories = [
     title: "Mechanical Seals",
     tagline: "Engineered sealing solutions for high pressure, temperature & corrosive services",
     image: "/images/catalogue/mechanical-seals-p1.webp",
-    badge: "API 682 & ISO Standards",
+    badge: "EN 12756 & ISO Standards",
     features: [
       "Balanced & Unbalanced Configurations",
       "Single Coil Spring & Multi-Spring Systems",
@@ -115,7 +115,7 @@ export const productCategories = [
         code: "SF-B Series",
         specs: "Pressure: Up to 35 bar | Temp: -30°C to +220°C | Speed: Up to 25 m/s",
         desc: "Designed for high-pressure industrial pumps, hydrocarbons, and chemical transfer services where pressure balancing reduces frictional heat and face wear.",
-        materials: "SS 316 Gland, SSiC / Carbon Faces, C-276 Springs, FKM / FFKM O-rings"
+        materials: "SS316 Gland, SSiC / Carbon Faces, C-276 Springs, FKM / FFKM O-rings"
       },
       {
         name: "SF-U Series Unbalanced Seal",
@@ -165,7 +165,7 @@ export const productCategories = [
         code: "CB-CYL Series",
         specs: "Shaft Dia: 25 mm to 400 mm | Marine & Industrial | Press-fit design",
         desc: "Full cylindrical sleeve bearings designed for stern tubes, strut brackets, rudder stocks, and vertical turbine submerged pump shafts.",
-        materials: "Naval Brass / Gunmetal Bronze shell with molded oil-resistant nitrile rubber"
+        materials: "Brass / Gunmetal Bronze shell with molded oil-resistant nitrile rubber"
       },
       {
         name: "Flanged Cutlass Bearings",
@@ -201,7 +201,7 @@ export const productCategories = [
         code: "SF-PUM-MET",
         specs: "Capacity: Up to 600 m³/hr | Head: Up to 160 m | ISO 5199 / 2858",
         desc: "Robust metallic overhung pumps with open, semi-open, or closed impellers for chemical, petrochemical, and general industrial liquid transfer.",
-        materials: "Cast Iron, Cast Steel, SS 304, SS 316, Duplex SS, Alloy 20"
+        materials: "Cast Iron, Cast Steel, SS 304, SS316, Duplex SS, Alloy 20"
       },
       {
         name: "Solid Non-Metallic Chemical Pumps",
@@ -255,7 +255,7 @@ export const industriesData = [
   {
     title: "Chemical & Petrochemical",
     desc: "Engineered seals and lined pumps handling concentrated acids, aromatics, solvents, and hazardous hydrocarbons.",
-    stat: "Zero-Leakage API 682"
+    stat: "EN 12756 / ISO 5199"
   },
   {
     title: "Marine & Shipbuilding",

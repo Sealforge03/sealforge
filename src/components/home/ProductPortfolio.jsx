@@ -17,9 +17,9 @@ const systems = [
     name: "Mechanical Seals (SF Series)",
     eyebrow: "Rotating Shaft Sealing",
     standardTag: "EN 12756 / ISO",
-    tagline: "Zero-Leakage Performance for Demanding Pump Services",
+    tagline: "High-Integrity Shaft Sealing for Demanding Pump Services",
     summary:
-      "Seven proven EN 12756 series—from balanced process seals (SF-B) handling up to 25 bar and 200 °C to outside PTFE bellows (SF-P), non-clogging single-spring (SF-S), elastomer bellows (SF-MJ), and direct Grundfos replacements (SF-G).",
+      "Seven mechanical seal series—including EN 12756 balanced (SF-B) and unbalanced (SF-U) process seals up to 25 bar and 200 °C, outside PTFE bellows (SF-P), single & tapered spring (SF-S / SF-T), elastomer bellows (SF-MJ), and direct Grundfos replacements (SF-G).",
     productImage: mechanicalSealsImg,
     ctaLabel: "Explore Mechanical Seals",
     ctaHref: "/products#mechanical-seals",
@@ -38,7 +38,7 @@ const systems = [
     standardTag: "ISO 5199 / ANSI B73.1",
     tagline: "Robust Hydraulic Transfer for Clean, Slurry & Corrosive Media",
     summary:
-      "Engineered for chemical process and harsh industrial duties—available in open/closed metallic impellers (ANSI B73.1, ISO 5199/2858), solid polymer moulded (PP/GRPP/UHMWPE), armoured polymer, and PVDF/FEP/PFA lined pumps up to 230 °C.",
+      "Engineered for chemical process and harsh industrial duties—available in open/closed metallic impellers (ANSI B73.1, ISO 5199/2858), solid polymer moulded (PP/GFRPP/UHMWPE), armoured polymer, and PVDF/FEP/PFA lined pumps up to 230 °C.",
     productImage: pumpsImg,
     ctaLabel: "Explore Industrial Pumps",
     ctaHref: "/products#industrial-pumps",
@@ -57,7 +57,7 @@ const systems = [
     standardTag: "25 MM – 400 MM BORE",
     tagline: "Low-Friction, Water-Lubricated Shaft Support for Marine & Pumps",
     summary:
-      "Sleeve and flanged bearings featuring resilient fluted rubber linings bonded inside naval brass, bronze, stainless steel, or composite shells—harnessing water to lubricate, cool, and continuously flush abrasive grit.",
+      "Sleeve and flanged bearings featuring resilient fluted rubber linings bonded inside brass, bronze, stainless steel, or composite shells—harnessing water to lubricate, cool, and continuously flush abrasive grit.",
     productImage: cutlassBearingImg,
     ctaLabel: "Explore Cutlass Bearings",
     ctaHref: "/products#cutlass-bearings",
@@ -65,7 +65,6 @@ const systems = [
       { label: "Shaft Diameters", val: "25 mm to 400 mm" },
       { label: "Shell Metallurgy", val: "Brass, Bronze, SS, Composite" },
       { label: "Lining Profiles", val: "Fluted, Spiral, Circular, Polygon" },
-      { label: "Lubricant Duty", val: "100% Water (Zero Oil)" },
     ],
   },
 ];

@@ -12,7 +12,7 @@ const channels = [
     value: companyInfo.phoneDisplay,
     href: `tel:${companyInfo.phone.replace(/\s+/g, "")}`,
     description:
-      "Available Monday – Saturday, 9:00 AM – 6:30 PM IST for immediate technical assistance and urgent breakdown support.",
+      "Available Monday – Friday, 9:00 AM – 5:00 PM IST for immediate technical assistance and urgent breakdown support.",
     action: "Call the technical desk",
   },
   {
@@ -29,7 +29,7 @@ const channels = [
     id: "office",
     Icon: MapPin,
     title: "Registered Office & Facility",
-    value: "A1 Chunawala Compound, LBS Marg, Kurla (West), Mumbai 400 070",
+    value: "Chunawala Compound, Kurla (West), Mumbai - 400 070",
     href: "#location",
     description:
       "Maharashtra, India. Direct logistical connectivity to domestic industrial zones and international shipping ports.",

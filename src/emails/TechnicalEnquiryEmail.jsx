@@ -426,7 +426,7 @@ export function TechnicalEnquiryEmail({
               .
             </Text>
             <Text style={styles.footerAddress}>
-              A1 Chunawala Compound, LBS Marg, Kurla (West), Mumbai 400 070,
+              Chunawala Compound, Kurla (West), Mumbai - 400 070,
               Maharashtra, India
             </Text>
           </Section>
@@ -494,7 +494,7 @@ export function buildTechnicalEnquiryPlainText({
   lines.push(
     "",
     "------------------------------------------------------------",
-    "SealForge · A1 Chunawala Compound, LBS Marg, Kurla (West), Mumbai 400 070, India",
+    "SealForge · Chunawala Compound, Kurla (West), Mumbai - 400 070, India",
   );
 
   return lines.join("\n");

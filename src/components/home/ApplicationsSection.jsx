@@ -44,11 +44,11 @@ const sectors = [
     image: marineImg,
     duty: "Stern tube bearing systems, rudder bearings, strut bearings, and ballast water centrifugal pumps engineered for zero hydrocarbon oil pollution.",
     answer:
-      "Water-lubricated cutlass sleeve bearings (25 mm to 400 mm) in ASTM B21 naval brass, bronze, and composite shells, alongside seawater pumps and seals.",
+      "Water-lubricated cutlass sleeve bearings (25 mm to 400 mm) in brass, bronze, and composite shells, alongside seawater pumps and seals.",
     equipment: "Propeller stern tubes, rudder post bearings, strut brackets, bilge & ballast pumps",
     build: [
       { label: "Bearings", value: "Fluted Cutlass Sleeve & Flanged" },
-      { label: "Shells", value: "Naval Brass, Bronze, SS, Composite" },
+      { label: "Shells", value: "Brass, Bronze, SS, Composite" },
       { label: "Lubricant", value: "100% Seawater (Zero Oil)" },
     ],
   },
@@ -64,14 +64,14 @@ const sectors = [
     equipment: "Boiler feed assist pumps, condensate extraction pumps, cooling tower circulation",
     build: [
       { label: "Seal Faces", value: "Antimony Carbon vs SSiC / TC" },
-      { label: "Metallurgy", value: "CF8M (316 SS), ISO 5199 Casings" },
+      { label: "Metallurgy", value: "CF8M (SS316), ISO 5199 Casings" },
       { label: "Cooling", value: "Thermosiphon & API Flush Plans" },
     ],
   },
   {
-    id: "water-wastewater",
-    name: "Water & Wastewater Treatment",
-    shortName: "Water & WW",
+    id: "water",
+    name: "Water",
+    shortName: "Water",
     icon: Waves,
     image: waterImg,
     duty: "Submersible pump seals, non-clogging raw sewage handling, effluent transfer, and borehole water lift with suspended solids.",
@@ -95,7 +95,7 @@ const sectors = [
       "Armoured solid polymer pumps with compression-moulded UHMWPE / PVDF wet ends paired with external PTFE bellows (SF-P) or balanced slurry seals.",
     equipment: "Phosphoric acid transfer pumps, scrubber circulation loops, ammonia reactors",
     build: [
-      { label: "Liners", value: "Transfer-Moulded PVDF & PFA" },
+      { label: "Pumps", value: "Moulded PVDF & PFA" },
       { label: "Seals", value: "External PTFE Bellows & Slurry" },
       { label: "Hardware", value: "Hastelloy C-276 & Pure SSiC" },
     ],

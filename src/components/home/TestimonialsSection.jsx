@@ -30,7 +30,7 @@ const testimonials = [
     product: "Cutlass Sleeve Bearing",
     featured: true,
     quote:
-      "Silt-heavy harbour water was wearing down our stern-tube sleeves. SealForge machined custom-clearance fluted bearings in naval brass with fast turnaround, keeping our dry-dock schedule on track.",
+      "Silt-heavy harbour water was wearing down our stern-tube sleeves. SealForge machined custom-clearance fluted bearings in brass with fast turnaround, keeping our dry-dock schedule on track.",
     author: "Chief Marine Superintendent",
     location: "Mumbai Harbour Fleet",
   },

@@ -4,15 +4,14 @@ import Reveal from "@/components/about/Reveal";
 import { companyInfo } from "@/data/company";
 
 const facilityAddress =
-  "A1 Chunawala Compound, LBS Marg, Kurla West, Mumbai 400070, Maharashtra, India";
+  "Chunawala Compound, Kurla (West), Mumbai - 400 070, Maharashtra, India";
 
 const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
   facilityAddress,
 )}`;
 
-const defaultMapEmbedUrl = `https://maps.google.com/maps?q=${encodeURIComponent(
-  `SealForge, ${facilityAddress}`,
-)}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
+const defaultMapEmbedUrl =
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2872.254855452103!2d72.87409387373647!3d19.074502552022725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c88d69e19b87%3A0x7d4aa265b0b63835!2sChunawala%20Compound%2C%2044%2C%20Lal%20Bahadur%20Shastri%20Marg%2C%20Shanti%20Nagar%2C%20Ambedkar%20Nagar%2C%20Kurla%20West%2C%20Kurla%2C%20Mumbai%2C%20Maharashtra%20400070!5e1!3m2!1sen!2sin!4v1797655647002!5m2!1sen!2sin";
 
 const mapEmbedUrl =
   process.env.NEXT_PUBLIC_SEALFORGE_MAP_EMBED_URL || defaultMapEmbedUrl;
@@ -50,9 +49,9 @@ export default function ContactLocation() {
 
                 <address className="mt-4 text-sm not-italic leading-6 text-white/85">
                   <span className="block font-semibold text-white">SealForge</span>
-                  A1 Chunawala Compound, LBS Marg
+                  Chunawala Compound
                   <br />
-                  Kurla (West), Mumbai 400 070
+                  Kurla (West), Mumbai - 400 070
                   <br />
                   Maharashtra, India
                 </address>
@@ -79,8 +78,8 @@ export default function ContactLocation() {
                     <span className="block font-semibold text-white">
                       Engineering desk hours
                     </span>
-                    Monday–Saturday · 9:00 AM–6:30 PM IST
-                    <span className="block text-white/65">Sunday · Closed</span>
+                    Monday–Friday · 9:00 AM–5:00 PM IST
+                    <span className="block text-white/65">Saturday – Sunday · Closed</span>
                   </p>
                 </div>
 

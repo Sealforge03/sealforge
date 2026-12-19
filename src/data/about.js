@@ -7,17 +7,17 @@ export const aboutProducts = [
     href: "/products#mechanical-seals",
     code: "SEALING / EN 12756 // SF SERIES",
     badge: "Up to 25 bar // -20°C to 200°C",
-    materials: "Silicon Carbide, Tungsten Carbide, Carbon Graphite, Alloy C-276, 316SS"
+    materials: "Silicon Carbide, Tungsten Carbide, Carbon Graphite, Alloy C-276, SS316"
   },
   {
     number: "02",
     name: "Industrial Pumps Division",
     description:
-      "Non-API overhung centrifugal pumps engineered to ISO 5199 and ANSI B73.1. Available in metallic, solid polymer (PP/GRPP/UHMWPE), and heavy-duty fluoropolymer lined (PVDF/FEP/PFA) constructions.",
+      "Non-API overhung centrifugal pumps engineered to ISO 5199 and ANSI B73.1. Available in metallic, solid polymer (PP/GFRPP/UHMWPE), and heavy-duty fluoropolymer lined (PVDF/FEP/PFA) constructions.",
     href: "/products#industrial-pumps",
     code: "FLUID HANDLING // ISO 5199 & ANSI B73.1",
     badge: "Up to 600 m³/hr // Heads to 160 m",
-    materials: "Carbon Steel, CF8M (316SS), Hastelloy C, Solid PP, PVDF & PFA Lining"
+    materials: "Carbon Steel, CF8M (SS316), Hastelloy C, Solid PP, PVDF & PFA Lining"
   },
   {
     number: "03",
@@ -27,7 +27,7 @@ export const aboutProducts = [
     href: "/products#cutlass-bearings",
     code: "WATER-LUBRICATED // HYDRODYNAMIC SLEEVE",
     badge: "25 mm to 400 mm Shaft Diameter",
-    materials: "Naval Brass, Marine Bronze, Stainless Steel, Phenolic Composite Shells"
+    materials: "Brass, Marine Bronze, Stainless Steel, Phenolic Composite Shells"
   },
 ];
 

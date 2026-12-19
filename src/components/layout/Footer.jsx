@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import { companyInfo } from "@/data/company";
 import Button from "@/components/common/Button";
-import logoWhite from "@/assets/logos/sealforge-white.svg";
+import logoWhite from "@/assets/logos/sealforge-white.png";
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -58,18 +58,15 @@ export default function Footer() {
           <div className="lg:col-span-5 space-y-5">
             <div className="space-y-3">
               <Link href="/" className="inline-block">
-                <div className="h-10 sm:h-11 w-auto flex items-center">
+                <div className="h-14 sm:h-16 lg:h-[72px] w-auto flex items-center">
                   <Image
                     src={logoWhite}
                     alt="SealForge Engineering logo"
                     loading="lazy"
-                    className="h-9 sm:h-10 w-auto object-contain"
+                    className="h-14 sm:h-16 lg:h-[72px] w-auto object-contain"
                   />
                 </div>
               </Link>
-              <p className="text-xs font-mono font-bold text-amber-400 uppercase tracking-widest block">
-                {companyInfo.tagline}
-              </p>
             </div>
 
             <p className="text-sm text-slate-300 leading-relaxed max-w-md font-normal">

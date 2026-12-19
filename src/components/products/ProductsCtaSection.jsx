@@ -90,7 +90,7 @@ export default function ProductsCtaSection() {
                     <span>Facility</span>
                   </dt>
                   <dd className="text-xs text-slate-700 leading-relaxed text-right font-medium">
-                    A1 Chunawala Compound, LBS Marg, Kurla (West), Mumbai 400 070
+                    Chunawala Compound, Kurla (West), Mumbai - 400 070
                   </dd>
                 </div>
               </dl>

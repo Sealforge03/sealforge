@@ -8,7 +8,7 @@ import tarikSunasaraPortrait from "@/assets/founders/tarik-sunasara-chief-financ
 
 const COMPANY = "SealForge Engineering Pvt. Ltd.";
 const ADDRESS =
-  "A1 Chunawala Compound, LBS Marg, Kurla (West), Mumbai 400070, Maharashtra, India";
+  "Chunawala Compound, Kurla (West), Mumbai - 400 070, Maharashtra, India";
 
 const founders = [
   {

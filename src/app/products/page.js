@@ -25,7 +25,7 @@ export const metadata = {
     "chemical process pump ISO 5199",
     "ANSI B73.1 overhung pump",
     "EN 12756 mechanical seal",
-    "A1 Chunawala Compound Kurla West"
+    "Chunawala Compound Kurla West"
   ],
   alternates: {
     canonical: `${SITE_URL}/products`,

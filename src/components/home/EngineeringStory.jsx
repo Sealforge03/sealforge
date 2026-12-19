@@ -27,7 +27,7 @@ const steps = [
     description:
       "Our engineers cross-reference face combinations (SSiC, Carbon, TC), elastomer grades (FKM, EPDM, FFKM), casing metallurgies, or cutlass clearances to eliminate premature failure risks.",
     image: compatibilityAnalysisImg,
-    parameters: "Face Hardness • PV Limits • Chemical Swell Rating • Flush Geometry",
+    parameters: "Face Hardness • PV (Pressure-Velocity) Limits • Chemical Swell Rating • Flush Geometry",
   },
   {
     step: "03",
@@ -74,7 +74,7 @@ export default function EngineeringStory() {
             </div>
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-md font-normal">
-              We do not sell rotating equipment &quot;off a generic shelf.&quot; Our application engineers analyze your operating parameters to ensure first-time-right fit and extended MTBM.
+              We do not sell rotating equipment &quot;off a generic shelf.&quot; Our application engineers analyze your operating parameters to ensure first-time-right fit and extended MTBM (Mean Time Between Maintenance).
             </p>
           </div>
         </Reveal>

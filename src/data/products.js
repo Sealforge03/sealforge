@@ -109,7 +109,7 @@ export const mechanicalSeals = [
       rotaryFace: "Glass-Filled PTFE or Carbon",
       stationaryFace: "99.5% Alumina Ceramic or Sintered Silicon Carbide",
       elastomers: "Pure Virgin / Modified PTFE Bellows",
-      springHardware: "316SS springs completely isolated outside the wetted fluid path",
+      springHardware: "SS316 springs completely isolated outside the wetted fluid path",
     },
     features: [
       "Outside-mounted configuration isolates all metal springs from aggressive media",
@@ -326,12 +326,12 @@ export const industrialPumps = [
       impellerType: "Open / Semi-open",
       sealing: "Inside-mounted Seal",
       moc: "Carbon Steel, Stainless Steel, Hastelloy and other metal alloy on request",
-      options: "Cooling jacket, gland packing",
+      options: "Inside-mounted mechanical seal",
     },
     features: [
       "Open or semi-open impeller handles solids-containing and less-clean process liquids",
       "Metallic construction selected according to pumped medium and operating conditions",
-      "Cost-effective and safe gland packing or inside-mounted mechanical seal options",
+      "Inside-mounted mechanical seal options for clean and light-slurry duties",
     ],
     applications: [
       "Chemical process transfer",
@@ -372,12 +372,12 @@ export const industrialPumps = [
       impellerType: "Closed",
       sealing: "Inside-mounted",
       moc: "Carbon Steel, Stainless Steel, Hastelloy and other metal alloy on request",
-      options: "Cooling jacket, gland packing",
+      options: "Inside-mounted mechanical seal",
     },
     features: [
       "Precision closed impeller delivers higher hydraulic efficiency across continuous duties",
       "Engineered to ISO 5199 / 2858 dimensional and hydraulic standards",
-      "Available with inside-mounted mechanical seal, cooling jacket, or gland packing",
+      "Available with inside-mounted mechanical seal configuration",
     ],
     applications: [
       "Chemical process transfer",
@@ -416,13 +416,13 @@ export const industrialPumps = [
     construction: {
       impellerType: "Semi-open",
       sealing: "Outside-mounted seal",
-      moc: "PP / GRPP / UHMWPE",
-      options: "Gland packing",
+      moc: "PP / GFRPP / UHMWPE",
+      options: "Outside-mounted mechanical seal",
     },
     features: [
       "100% solid polymer moulded wetted components eliminate metallic corrosion",
       "Outside-mounted mechanical seal isolates spring hardware from aggressive chemicals",
-      "Available in PP, GRPP, and UHMWPE constructions",
+      "Available in PP, GFRPP, and UHMWPE constructions",
     ],
     applications: [
       "Corrosive chemical transfer",
@@ -452,17 +452,17 @@ export const industrialPumps = [
       head: "Up to 200 m",
       maxPressure: "10 bar",
       maxTemp: "110 °C",
-      speed: "2900 rpm",
+      speed: "3600 rpm",
       flange: "ANSI B16.5 Class 150",
     },
     construction: {
-      sealing: "Fully enclosed seal",
-      moc: "PP / GRPP / UHMWPE",
+      sealing: "Outside-mounted seal",
+      moc: "PP / GFRPP / UHMWPE",
       options: "Lined polymer material with metal reinforcement",
     },
     features: [
       "Combines polymer chemical resistance with rigid external metal reinforcement",
-      "Fully enclosed mechanical seal handles elevated pressure duties",
+      "Outside-mounted mechanical seal handles elevated pressure duties",
       "Designed to ISO 5199 / 2858 with ANSI B16.5 Class 150 flanges",
     ],
     applications: [
@@ -487,26 +487,26 @@ export const industrialPumps = [
     category: "industrial-pumps",
     badge: "3. Polymer-Lined | PP / PVDF / FEP / PFA",
     specs: {
-      pumpType: "Polymer-lined end-suction / Overhung pump with gland packing",
+      pumpType: "Polymer lined end-suction /overhung centrifugal pump",
       impellerType: "Semi-open",
       standard: "ISO 5199 / 2858",
       capacity: "Up to 400–600 m³/hr",
       head: "Up to 100–120 m",
       maxPressure: "10 bar (16 bar for PVDF/FEP/PFA)",
       maxTemp: "Up to 120 °C (230 °C for PVDF/FEP/PFA)",
-      speed: "3000 rpm",
+      speed: "3600 rpm",
       flange: "ANSI B16.5 Class 150",
     },
     construction: {
       impellerType: "Semi-open",
       sealing: "Inside / Outside mounted seal",
       moc: "PP / PVDF / FEP / PFA / PTFE",
-      options: "Cooling jacket; single / double mechanical-seal options",
+      options: "Single / double mechanical-seal options",
     },
     features: [
       "Suitable for highly corrosive liquids with PP, PVDF, FEP, and PFA lining options",
       "FEP/PFA/PVDF configurations rated up to 400 m³/hr, 100 m head, 16 bar, and 230 °C",
-      "Inside or outside mounted mechanical seal with optional cooling jacket",
+      "Inside or outside mounted mechanical seal options",
     ],
     applications: [
       "Chemical process transfer",
@@ -733,7 +733,7 @@ export const materialGuide = {
     "Always select sealing faces as a compatible pair (e.g. SSiC vs SSiC for abrasives, SSiC vs Carbon for clean duties).",
     "Select the secondary elastomer based on fluid chemistry, concentration, temperature, and pressure—never temperature alone.",
     "Use Silicon Carbide or Tungsten Carbide where solids, crystals, or abrasive particulates make carbon/ceramic unsuitable.",
-    "Verify wetted casing metallurgy (Carbon Steel, 316SS, Hastelloy C) or fluoropolymer lining (PVDF, PFA) against fluid corrosiveness.",
+    "Verify wetted casing metallurgy (Carbon Steel, SS316, Hastelloy C) or fluoropolymer lining (PVDF, PFA) against fluid corrosiveness.",
   ],
 };
 

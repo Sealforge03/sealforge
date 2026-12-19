@@ -29,12 +29,12 @@ const materialIntegrity = [
   {
     category: "Pump Metallurgy & Polymers",
     items:
-      "Carbon Steel, CF8M (316SS), Hastelloy C-276, Solid PP / GRPP / UHMWPE, and thick PVDF / FEP / PFA wetted liners.",
+      "Carbon Steel, CF8M (SS316), Hastelloy C-276, Solid PP / GFRPP / UHMWPE, and PVDF / FEP / PFA.",
   },
   {
     category: "Cutlass Bearing Alloys & Shells",
     items:
-      "Naval Brass, Marine Phosphor Bronze, Stainless Steel, and Non-Metallic Phenolic Resin Composites.",
+      "Brass, Marine Phosphor Bronze, Stainless Steel, and Non-Metallic Phenolic Resin Composites.",
   },
 ];
 

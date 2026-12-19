@@ -5,6 +5,7 @@ import AboutStory from "@/components/about/AboutStory";
 import AboutProducts from "@/components/about/AboutProducts";
 import AboutStandards from "@/components/about/AboutStandards";
 import AboutProcess from "@/components/about/AboutProcess";
+import ContactApplicationSupport from "@/components/contact/ContactApplicationSupport";
 import AboutClosing from "@/components/about/AboutClosing";
 
 export default function AboutPage() {
@@ -25,7 +26,10 @@ export default function AboutPage() {
       {/* 5. How We Collaborate with Plant & Marine Engineers */}
       <AboutProcess />
 
-      {/* 6. Registered Mumbai Facility & Engineering Consultation CTA */}
+      {/* 6. Application Support (Operating Conditions Factors) */}
+      <ContactApplicationSupport />
+
+      {/* 7. Registered Mumbai Facility & Engineering Consultation CTA */}
       <AboutClosing />
     </div>
   );

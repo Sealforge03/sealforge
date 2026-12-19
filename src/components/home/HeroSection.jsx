@@ -16,10 +16,10 @@ const SLIDES = [
   {
     id: "mechanical-seals",
     name: "Mechanical Seals",
-    eyebrow: "01 / FLUID CONTAINMENT",
+    eyebrow: "01 / MECHANICAL SEAL",
     lines: ["PRECISION", "MECHANICAL", "SEALS."],
     description:
-      "EN 12756 balanced, unbalanced, bellows, and OEM replacement seals engineered for zero-leakage containment in severe process duties.",
+      "Balanced, unbalanced, bellows, and OEM replacement mechanical seals engineered for reliable fluid containment in severe process duties.",
     specs: ["EN 12756 Compliant", "Up to 25 Bar", "SiC / Carbon / Viton"],
     primaryLabel: "Explore Seals",
     primaryHref: "/products",
@@ -29,11 +29,11 @@ const SLIDES = [
   {
     id: "industrial-pumps",
     name: "Industrial Centrifugal Pumps",
-    eyebrow: "02 / PROCESS TRANSFER",
+    eyebrow: "02 / CENTRIFUGAL PUMP",
     lines: ["CORROSION", "RESISTANT", "PUMPS."],
     description:
       "Non-API overhung centrifugal pumps in metallic, solid polymer, and fluoropolymer-lined builds for corrosive chemical transfer.",
-    specs: ["ISO 5199 / ANSI B73.1", "PP / PVDF / PFA Lined", "Zero-Leakage Ready"],
+    specs: ["ISO 5199 / ANSI B73.1", "PP / PVDF / PFA Lined", "Up to 600 m³/hr · 160 m"],
     primaryLabel: "Explore Pumps",
     primaryHref: "/products",
     image: pumpsImg,
@@ -42,11 +42,11 @@ const SLIDES = [
   {
     id: "cutlass-bearings",
     name: "Water-Lubricated Cutlass Bearings",
-    eyebrow: "03 / SHAFT SUPPORT",
+    eyebrow: "03 / CUTLASS BEARING",
     lines: ["WATER", "LUBRICATED", "BEARINGS."],
     description:
       "Fluted nitrile-lined sleeve and flanged cutlass bearings built for silent, hydrodynamic shaft support in marine and hydro turbines.",
-    specs: ["25 mm – 400 mm Bore", "Naval Brass / Bronze", "Hydrodynamic Flutes"],
+    specs: ["25 mm – 400 mm Bore", "Brass / Bronze", "Hydrodynamic Flutes"],
     primaryLabel: "Explore Bearings",
     primaryHref: "/products",
     image: cutlassBearingImg,

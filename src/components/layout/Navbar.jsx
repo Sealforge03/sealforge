@@ -7,8 +7,8 @@ import { usePathname } from "next/navigation";
 import { Phone, Mail, ArrowRight, ArrowUpRight } from "lucide-react";
 import { companyInfo } from "@/data/company";
 import Button from "@/components/common/Button";
-import logoBlue from "@/assets/logos/sealforge.svg";
-import logoWhite from "@/assets/logos/sealforge-white.svg";
+import logoBlue from "@/assets/logos/sealforge-blue.png";
+import logoWhite from "@/assets/logos/sealforge-white.png";
 
 const NAV_LINKS = [
   { label: "Home", sublabel: "Overview", href: "/" },
@@ -121,7 +121,7 @@ export default function Navbar() {
                 src={useSolidWhiteBar ? logoBlue : logoWhite}
                 alt="SealForge Engineering logo"
                 priority
-                className="h-8 sm:h-9 w-auto object-contain"
+                className="h-11 sm:h-12 w-auto object-contain"
               />
             </Link>
 

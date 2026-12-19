@@ -192,7 +192,7 @@ export default function ContactApplicationSupport() {
   return (
     <section
       aria-labelledby="application-support-title"
-      className="border-b border-slate-200 bg-slate-50/70 py-14 sm:py-18 lg:py-22"
+      className="border-b border-slate-200 bg-white py-14 sm:py-18 lg:py-22"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10 sm:space-y-12">
         <Reveal className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
@@ -217,7 +217,7 @@ export default function ContactApplicationSupport() {
               compatibility all shape the right seal or pump configuration. Share
               what you have—our engineers will help narrow it down.
             </p>
-            <Button variant="primary" href="#conversation">
+            <Button variant="primary" href="/contact#conversation">
               Talk to Our Engineers
             </Button>
           </div>

@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import SmoothScrollProvider from "@/components/layout/SmoothScrollProvider";
+import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import productsHeroCompositeImg from "@/assets/about/SealForge Industrial Pump Components.png";
 import { DEFAULT_SOCIAL_IMAGE, SITE_NAME, SITE_URL } from "@/lib/seo";
 
@@ -39,7 +40,7 @@ export const metadata = {
     "overhung centrifugal pump",
     "polymer lined pump",
     "SealForge Mumbai",
-    "API 682 seals",
+    "EN 12756 seals",
     "ISO 5199 pumps"
   ],
   authors: [{ name: "SealForge Engineering" }],
@@ -99,6 +100,7 @@ export default function RootLayout({ children }) {
           <main className="flex-1 w-full">{children}</main>
           <Footer />
         </SmoothScrollProvider>
+        <WhatsAppButton />
       </body>
     </html>
   );

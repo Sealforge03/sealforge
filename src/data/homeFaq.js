@@ -2,12 +2,12 @@ export const homeFaqs = [
   {
     question: "What rotating equipment does SealForge manufacture in Mumbai?",
     answer:
-      "SealForge manufactures precision mechanical seals (SF-B, SF-U, SF-P, SF-S, SF-T, SF-M, and SF-G series), non-API overhung industrial centrifugal pumps (metallic, solid polymer, and fluoropolymer-lined), and water-lubricated cutlass sleeve bearings at our facility in Kurla (West), Mumbai, India.",
+      "SealForge manufactures precision mechanical seals (SF-B, SF-U, SF-P, SF-S, SF-T, SF-MJ, and SF-G series), non-API overhung industrial centrifugal pumps (metallic, solid polymer, and fluoropolymer-lined), and water-lubricated cutlass sleeve bearings.",
   },
   {
     question: "Which international standards do SealForge seals and pumps follow?",
     answer:
-      "Our mechanical seals are engineered to EN 12756 (DIN 24960) seal cavity dimensions, while our industrial process pumps are built to ISO 5199, ISO 2858, and ANSI B73.1 hydraulic and dimensional envelopes with ANSI B16.5 Class 150 flanges.",
+      "Our mechanical seals are engineered to EN 12756 (DIN 24960) seal cavity dimensions, while our industrial process pumps are built to ISO 5199, ISO 2858, and ANSI B73.1 hydraulic and dimensional envelopes.",
   },
   {
     question:
@@ -31,6 +31,6 @@ export const homeFaqs = [
     question:
       "How do I request an engineering recommendation or quotation from SealForge?",
     answer:
-      "Share your fluid chemistry, temperature, pressure, shaft speed, or existing part number via our online technical enquiry form, or reach our Mumbai engineering desk on +91 99878 15272 or sales@sealforge.in (Monday – Saturday, 9:00 AM – 7:00 PM IST).",
+      "Share your fluid chemistry, temperature, pressure, shaft speed, or existing part number via our online technical enquiry form, or reach our Mumbai engineering desk on +91 99878 15272 or sales@sealforge.in (Monday – Friday, 9:00 AM – 5:00 PM IST).",
   },
 ];

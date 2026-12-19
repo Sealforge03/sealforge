@@ -20,7 +20,7 @@ export const metadata = {
     "rotating equipment sealing solutions",
     "chemical process pump manufacturer",
     "water lubricated sleeve bearing supplier",
-    "A1 Chunawala Compound Kurla West"
+    "Chunawala Compound Kurla West"
   ],
   alternates: { canonical: `${SITE_URL}/about` },
   openGraph: {
