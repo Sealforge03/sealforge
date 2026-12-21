@@ -99,7 +99,7 @@ function getAbsoluteSiteUrl(siteUrl) {
   const raw = (
     siteUrl ||
     process.env.NEXT_PUBLIC_SITE_URL ||
-    "https://www.sealforge.in"
+    "https://sealforge.in"
   ).trim();
   const normalized =
     raw.startsWith("http://") || raw.startsWith("https://")
@@ -131,7 +131,8 @@ export function TechnicalEnquiryEmail({
 }) {
   const baseUrl = getAbsoluteSiteUrl(siteUrl);
   const bannerUrl =
-    bannerSrc || `${baseUrl}/email/sealforge-portfolio-banner.jpg`;
+    bannerSrc || `${baseUrl}/email/sealforge-portfolio-banner.png`;
+  const logoUrl = `${baseUrl}/email/sealforge-logo-white.webp`;
   const previewText = `New Technical Enquiry: ${enquiry.enquiryType} — ${enquiry.companyName}`;
   const formattedTime = formatReadableDate(submittedAt);
 
@@ -169,10 +170,18 @@ export function TechnicalEnquiryEmail({
           <Section className="sf-header" style={styles.header}>
             <Row>
               <Column className="sf-stack" style={{ verticalAlign: "middle" }}>
-                <Text style={styles.logoBox}>SealForge®</Text>
-                <Text style={styles.brandTagline}>
-                  PRECISION · PERFORMANCE · TRUST
-                </Text>
+                <Img
+                  src={logoUrl}
+                  alt="SealForge — Precision. Performance. Trust."
+                  width="180"
+                  height="52"
+                  style={{
+                    display: "block",
+                    width: "180px",
+                    height: "auto",
+                    maxWidth: "100%",
+                  }}
+                />
               </Column>
               <Column
                 align="right"

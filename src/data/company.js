@@ -7,7 +7,7 @@ export const companyInfo = {
   phone: "+91 99878 15272",
   phoneDisplay: "+91 99878 15272",
   email: "sales@sealforge.in",
-  website: "www.sealforge.in",
+  website: "sealforge.in",
   address: {
     line1: "Chunawala Compound",
     line2: "Kurla (West), Mumbai - 400 070",

@@ -1,6 +1,6 @@
 import { companyInfo } from "@/data/company";
 
-export const SITE_URL = "https://www.sealforge.in";
+export const SITE_URL = "https://sealforge.in";
 export const SITE_NAME = "SealForge";
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const DEFAULT_SOCIAL_IMAGE = `${SITE_URL}/og-image.jpg`;
