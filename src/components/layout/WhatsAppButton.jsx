@@ -138,6 +138,7 @@ export default function WhatsAppButton() {
     <a
       ref={buttonRef}
       href={WHATSAPP_HREF}
+      draggable={false}
       target="_blank"
       rel="noopener noreferrer"
       aria-label={`Chat with ${companyInfo.name} on WhatsApp`}

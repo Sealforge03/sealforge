@@ -75,7 +75,13 @@ function ProductCard({ sys, index }) {
       className="sticky"
       style={{ top: `calc(74px + ${index * 12}px)`, zIndex: index + 1 }}
     >
-      <div className="group relative overflow-hidden rounded-2xl sm:rounded-3xl bg-white border border-slate-200/90 shadow-[0_20px_50px_-20px_rgba(10,17,34,0.18)] transition-all duration-300 hover:shadow-[0_28px_60px_-20px_rgba(10,17,34,0.24)]">
+      <div
+        className={`group relative overflow-hidden rounded-2xl sm:rounded-3xl bg-white border border-slate-200/90 transition-all duration-300 ${
+          index > 0
+            ? "shadow-[0_-28px_56px_-8px_rgba(10,17,34,0.42),0_20px_50px_-20px_rgba(10,17,34,0.18)] hover:shadow-[0_-32px_60px_-8px_rgba(10,17,34,0.48),0_28px_60px_-20px_rgba(10,17,34,0.24)]"
+            : "shadow-[0_20px_50px_-20px_rgba(10,17,34,0.18)] hover:shadow-[0_28px_60px_-20px_rgba(10,17,34,0.24)]"
+        }`}
+      >
         {/* Subtle top brand accent hairline */}
         <div
           aria-hidden="true"

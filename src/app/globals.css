@@ -211,3 +211,16 @@ body:has([data-not-found-page]) [data-navbar-spacer],
 body:has([data-not-found-page]) footer {
   display: none !important;
 }
+
+@keyframes heroFadeOut {
+  from {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: blur(0px);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, -8px, 0);
+    filter: blur(6px);
+  }
+}

@@ -336,7 +336,11 @@ export default function HeroSection() {
             {exitingSlide && (
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-0 animate-[heroFadeOut_340ms_cubic-bezier(0.22,1,0.36,1)_forwards]"
+                style={{
+                  animation:
+                    "heroFadeOut 340ms cubic-bezier(0.22, 1, 0.36, 1) forwards",
+                }}
+                className="pointer-events-none absolute inset-0"
               >
                 <div className="inline-flex items-center gap-2 text-[11px] font-mono font-bold tracking-[0.2em] uppercase text-bronze-300 mb-3">
                   <span className="w-1.5 h-1.5 rounded-full bg-bronze-400" />
@@ -490,21 +494,6 @@ export default function HeroSection() {
           </div>
         </div>
       </div>
-
-      <style jsx>{`
-        @keyframes heroFadeOut {
-          from {
-            opacity: 1;
-            transform: translate3d(0, 0, 0);
-            filter: blur(0px);
-          }
-          to {
-            opacity: 0;
-            transform: translate3d(0, -8px, 0);
-            filter: blur(6px);
-          }
-        }
-      `}</style>
     </section>
   );
 }
